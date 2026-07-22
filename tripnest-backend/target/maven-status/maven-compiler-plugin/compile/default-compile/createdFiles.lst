@@ -1,0 +1,14 @@
+tripnest_backend\service\AuthService.class
+tripnest_backend\repository\RoleRepository.class
+tripnest_backend\entity\Role.class
+tripnest_backend\repository\UserRepository.class
+tripnest_backend\dto\LoginRequest.class
+tripnest_backend\dto\SignupRequest.class
+tripnest_backend\repository\TripRepository.class
+tripnest_backend\dto\JwtResponse.class
+tripnest_backend\dto\MessageResponse.class
+tripnest_backend\security\SecurityConfig.class
+tripnest_backend\entity\Trip.class
+tripnest_backend\TripnestBackendApplication.class
+tripnest_backend\controller\AuthController.class
+tripnest_backend\entity\User.class
